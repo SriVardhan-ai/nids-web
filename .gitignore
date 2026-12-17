@@ -1,0 +1,6 @@
+models/
+__pycache__/
+.env*
+.venv/
+*.pcap*
+*.csv
